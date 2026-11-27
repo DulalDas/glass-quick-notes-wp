@@ -2,9 +2,9 @@
 
 Fast microblog for WordPress: post short notes from the dashboard, hashtags, public notes page, shortcode and RSS feed. Private notes stay private.
 
-![Preview](docs/preview.png)
+![Preview](screenshots/preview.png)
 
-![Preview 2](docs/preview2.png)
+![Preview 2](screenshots/preview2.png)
 
 ## Install
 
